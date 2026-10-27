@@ -1,7 +1,7 @@
 
 Pod::Spec.new do |s|
   s.name             = 'UBiddingCSJAdapter'
-  s.version          = '7.8.0.7.1'
+  s.version          = '7.8.0.7.2'
   s.summary          = 'UBiddingCSJAdapter'
   s.homepage         = 'https://www.ubixai.com/product/md'
   s.author           = { 'zhugq' => 'guoqiang.zhu@ubixai.com' }
